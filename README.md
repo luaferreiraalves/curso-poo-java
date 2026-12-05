@@ -1,18 +1,24 @@
-## Getting Started
+## Projeto: curso de POO em Java do Curso em Vídeo
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Repositório com exercícios e códigos desenvolvidos durante o curso.
 
-## Folder Structure
+## Sobre:
 
-The workspace contains two folders by default, where:
+O objetivo deste repositório é praticar e registrar aprendizados nos conceitos básicos de POO:
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+- Classes e Objetos.
+- Atributos e métodos.
+- Encapsulamento.
+- Herança.
+- Polimorfismo.
+- Abstração.
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+# Tecnologias: 
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+- Java (JDK)
+- IDE: VS Code
 
-## Dependency Management
+# Créditos:
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+Curso: [Curso de POO Java - Curso em Vídeo](https://www.youtube.com/watch?v=wNaoX6VOj54)
+Professor: Gustavo Guanabara.
