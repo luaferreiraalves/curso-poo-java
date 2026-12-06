@@ -3,7 +3,7 @@ public class Caneta {
     String cor;
     float ponta;
     int carga;
-    boolean tamapada;
+    boolean tampada;
 
 
     void status() {
@@ -12,7 +12,7 @@ public class Caneta {
         System.out.println("Ponta: " + this.ponta);
         System.out.println("Carga: " + this.carga + "%");
         System.out.println("Está tampada? ");
-        if (tamapada == true) {
+        if (tampada == true) {
             System.out.println("Sim");
         } else {
             System.out.println("Não");
@@ -20,15 +20,15 @@ public class Caneta {
     }
 
     void tampar() {
-        this.tamapada = true;
+        this.tampada = true;
     }
 
     void destampar() {
-        this.tamapada = false;
+        this.tampada = false;
     }
 
     void rabiscar() {
-        if (this.tamapada == false) {
+        if (this.tampada == false) {
             System.out.println("Rabiscando....");
         } else {
             System.out.println("Está tampada, não é possível rabiscar :(");
