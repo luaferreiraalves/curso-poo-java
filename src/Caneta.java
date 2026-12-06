@@ -12,7 +12,7 @@ public class Caneta {
         System.out.println("Ponta: " + this.ponta);
         System.out.println("Carga: " + this.carga + "%");
         System.out.println("Está tampada? ");
-        if (this.tamapada = true) {
+        if (tamapada == true) {
             System.out.println("Sim");
         } else {
             System.out.println("Não");
@@ -20,14 +20,18 @@ public class Caneta {
     }
 
     void tampar() {
-
+        this.tamapada = true;
     }
 
     void destampar() {
-
+        this.tamapada = false;
     }
 
     void rabiscar() {
-
+        if (this.tamapada == false) {
+            System.out.println("Rabiscando....");
+        } else {
+            System.out.println("Está tampada, não é possível rabiscar :(");
+        }
     }
 }
