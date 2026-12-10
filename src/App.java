@@ -2,11 +2,11 @@ public class App {
     public static void main(String[] args) {
         Caneta c1 = new Caneta();
 
-        c1.modelo = "Bic Comum";
-        c1.cor = "Preta";
-        c1.carga = 30;
-        c1.ponta = 0.7f;
-        c1.tampada = false;
+        c1.setModelo("Bic Comum");
+        c1.setCor("Preta");
+        c1.setCarga(30);
+        c1.setPonta(20f);
+        c1.setTampada(false);
 
         c1.status();
         c1.rabiscar();
